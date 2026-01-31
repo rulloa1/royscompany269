@@ -1,0 +1,7 @@
+{
+  "name": "ROYSCOMPANY",
+  "description": "Hyper-Architectural Experience website featuring futuristic design, 3D transformations, and interactive particle background.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

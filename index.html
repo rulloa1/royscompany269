@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EAST HOME | Hyper-Architectural Experience</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;700&family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Source+Code+Pro:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Extra Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        /* CORE SETTINGS */
+        :root {
+            --void: #000000;
+            --space: #0A0A0F;
+            --quantum: #00FF9D;
+            --psych: #7B2CBF;
+            --neon: #FF006E;
+            --cyan: #00FFF0;
+        }
+        body {
+            background-color: var(--space);
+            color: white;
+            cursor: none; /* Custom cursor */
+            overflow-x: hidden;
+            font-family: 'Exo 2', sans-serif;
+        }
+        /* CUSTOM SCROLLBAR */
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--void);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--quantum);
+            border-radius: 2px;
+        }
+        /* ANIMATIONS */
+        @keyframes float {
+            0% { transform: translateY(0px) rotate3d(1, 1, 1, 0deg); }
+            50% { transform: translateY(-20px) rotate3d(1, 1, 1, 2deg); }
+            100% { transform: translateY(0px) rotate3d(1, 1, 1, 0deg); }
+        }
+        @keyframes glitch {
+            0% { transform: translate(0); }
+            20% { transform: translate(-2px, 2px); }
+            40% { transform: translate(-2px, -2px); }
+            60% { transform: translate(2px, 2px); }
+            80% { transform: translate(2px, -2px); }
+            100% { transform: translate(0); }
+        }
+        @keyframes growth {
+            0% { transform: scaleX(0); }
+            100% { transform: scaleX(1); }
+        }
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+        /* UTILITIES */
+        .perspective-1000 { perspective: 1000px; }
+        .preserve-3d { transform-style: preserve-3d; }
+        .backface-hidden { backface-visibility: hidden; }
+        .font-orbitron { font-family: 'Orbitron', sans-serif; }
+        .font-rajdhani { font-family: 'Rajdhani', sans-serif; }
+        .font-code { font-family: 'Source Code Pro', monospace; }
+        .glass-panel {
+            background: rgba(10, 10, 15, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 0 30px rgba(0,0,0,0.5);
+        }
+        .neon-text { text-shadow: 0 0 10px rgba(0, 255, 157, 0.5); }
+        .glitch-hover:hover {
+            animation: glitch 0.3s cubic-bezier(.25, .46, .45, .94) both infinite;
+            color: var(--quantum);
+        }
+        .text-quantum { color: var(--quantum); }
+        .text-neon { color: var(--neon); }
+        .text-psych { color: var(--psych); }
+        .text-cyan { color: var(--cyan); }
+        .bg-quantum { background-color: var(--quantum); }
+        .border-quantum { border-color: var(--quantum); }
+
+        /* SCANLINE OVERLAY */
+        .scanlines::before {
+            content: " ";
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            right: 0;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+            z-index: 2;
+            background-size: 100% 2px, 3px 100%;
+            pointer-events: none;
+        }
+
+        /* Additional Font Classes */
+        .font-geist { font-family: 'Geist', sans-serif !important; }
+        .font-roboto { font-family: 'Roboto', sans-serif !important; }
+        .font-montserrat { font-family: 'Montserrat', sans-serif !important; }
+        .font-poppins { font-family: 'Poppins', sans-serif !important; }
+        .font-playfair { font-family: 'Playfair Display', serif !important; }
+        .font-instrument-serif { font-family: 'Instrument Serif', serif !important; }
+        .font-merriweather { font-family: 'Merriweather', serif !important; }
+        .font-bricolage { font-family: 'Bricolage Grotesque', sans-serif !important; }
+        .font-jakarta { font-family: 'Plus Jakarta Sans', sans-serif !important; }
+        .font-manrope { font-family: 'Manrope', sans-serif !important; }
+        .font-space-grotesk { font-family: 'Space Grotesk', sans-serif !important; }
+        .font-work-sans { font-family: 'Work Sans', sans-serif !important; }
+        .font-pt-serif { font-family: 'PT Serif', serif !important; }
+        .font-geist-mono { font-family: 'Geist Mono', monospace !important; }
+        .font-space-mono { font-family: 'Space Mono', monospace !important; }
+        .font-quicksand { font-family: 'Quicksand', sans-serif !important; }
+        .font-nunito { font-family: 'Nunito', sans-serif !important; }
+        .font-newsreader { font-family: 'Newsreader', serif !important; }
+        .font-google-sans-flex { font-family: 'Google Sans Flex', sans-serif !important; }
+        .font-oswald { font-family: 'Oswald', sans-serif !important; }
+        .font-dm-sans { font-family: 'DM Sans', sans-serif !important; }
+        .font-cormorant { font-family: 'Cormorant Garamond', serif !important; }
+    </style>
+    
+    <script>
+        // Configure Tailwind to include custom 3D transform utilities
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        void: '#000000',
+                        space: '#0A0A0F',
+                        quantum: '#00FF9D',
+                        psych: '#7B2CBF',
+                        neon: '#FF006E',
+                        cyan: '#00FFF0',
+                    }
+                }
+            },
+            plugins: [
+                function({ addUtilities }) {
+                    const rotateXUtilities = {};
+                    const rotateYUtilities = {};
+                    const rotateZUtilities = {};
+                    const rotateValues = [0, 5, 10, 15, 20, 30, 45, 75];
+
+                    const transformString = `
+                        translate3d(var(--tw-translate-x, 0), var(--tw-translate-y, 0), var(--tw-translate-z, 0))
+                        rotateX(var(--tw-rotate-x, 0))
+                        rotateY(var(--tw-rotate-y, 0))
+                        rotateZ(var(--tw-rotate-z, 0))
+                        skewX(var(--tw-skew-x, 0))
+                        skewY(var(--tw-skew-y, 0))
+                        scaleX(var(--tw-scale-x, 1))
+                        scaleY(var(--tw-scale-y, 1))
+                    `.replace(/\s+/g, ' ').trim();
+
+                    // Generate rotate-x utilities
+                    rotateValues.forEach((value) => {
+                        rotateXUtilities[`.rotate-x-${value}`] = {
+                            '--tw-rotate-x': `${value}deg`,
+                            transform: transformString,
+                        };
+                        if (value !== 0) {
+                            rotateXUtilities[`.-rotate-x-${value}`] = {
+                                '--tw-rotate-x': `-${value}deg`,
+                                transform: transformString,
+                            };
+                        }
+                    });
+
+                    // Generate rotate-y utilities
+                    rotateValues.forEach((value) => {
+                        rotateYUtilities[`.rotate-y-${value}`] = {
+                            '--tw-rotate-y': `${value}deg`,
+                            transform: transformString,
+                        };
+                        if (value !== 0) {
+                            rotateYUtilities[`.-rotate-y-${value}`] = {
+                                '--tw-rotate-y': `-${value}deg`,
+                                transform: transformString,
+                            };
+                        }
+                    });
+
+                    // Generate rotate-z utilities
+                    rotateValues.forEach((value) => {
+                        rotateZUtilities[`.rotate-z-${value}`] = {
+                            '--tw-rotate-z': `${value}deg`,
+                            transform: transformString,
+                        };
+                        if (value !== 0) {
+                            rotateZUtilities[`.-rotate-z-${value}`] = {
+                                '--tw-rotate-z': `-${value}deg`,
+                                transform: transformString,
+                            };
+                        }
+                    });
+
+                    // Perspective utilities
+                    const perspectiveUtilities = {
+                        ".perspective-none": { perspective: "none" },
+                        ".perspective-dramatic": { perspective: "100px" },
+                        ".perspective-near": { perspective: "300px" },
+                        ".perspective-normal": { perspective: "500px" },
+                        ".perspective-midrange": { perspective: "800px" },
+                        ".perspective-distant": { perspective: "1200px" },
+                    };
+
+                    // Transform style utilities
+                    const transformStyleUtilities = {
+                        ".transform-style-preserve-3d": { "transform-style": "preserve-3d" },
+                        ".transform-style-flat": { "transform-style": "flat" },
+                    };
+
+                    addUtilities({
+                        ...rotateXUtilities,
+                        ...rotateYUtilities,
+                        ...rotateZUtilities,
+                        ...perspectiveUtilities,
+                        ...transformStyleUtilities,
+                    });
+                }
+            ]
+        };
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.39.0",
+    "vite": "https://esm.sh/vite@^7.3.1",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2"
+  }
+}
+</script>
+</head>
+<body class="antialiased selection:bg-[#00FF9D] selection:text-black">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
